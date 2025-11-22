@@ -1,0 +1,2 @@
+This design is about a database that keeps records of all data of the undergraduate majors and their corresponding starting and median salary. The goal of the project is to get insights of the salary according to the undergraduate majors, the type and the location of school and help students to choose their majors and career path.
+<img width="4744" height="70" alt="image" src="https://github.com/user-attachments/assets/5973ab88-ee4b-4807-be1c-bef2360797fa" />
